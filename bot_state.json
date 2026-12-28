@@ -24,8 +24,8 @@
     "BTC-USD": {
       "signal": 0,
       "upper": 50420.12890625,
-      "lower": 43018.3359375,
-      "price": 49856.12890625,
+      "lower": 43988.5390625,
+      "price": 49297.64453125,
       "symbol": "BTC-USD"
     }
   },
@@ -46,12 +46,12 @@
       "liquidity_score": 0.5300884705298963,
       "signal_decay_score": 0.0,
       "stop_loss_price": 29.68,
-      "time_stop_date": "2027-01-16",
+      "time_stop_date": "2027-01-17",
       "max_hold_days": 20,
       "kelly_fraction": 0.015045073099798485,
       "risk_per_trade_pct": 1.5045073099798485,
       "lookback_days": 82,
-      "timestamp": "2026-12-27T01:19:44.496969"
+      "timestamp": "2026-12-28T01:59:53.117936"
     },
     "QLD": {
       "symbol": "QLD",
@@ -69,12 +69,12 @@
       "liquidity_score": 0.258968691945576,
       "signal_decay_score": 1.0,
       "stop_loss_price": 71.38,
-      "time_stop_date": "2027-01-16",
+      "time_stop_date": "2027-01-17",
       "max_hold_days": 20,
       "kelly_fraction": 0,
       "risk_per_trade_pct": 0,
       "lookback_days": 82,
-      "timestamp": "2026-12-27T01:19:44.643438"
+      "timestamp": "2026-12-28T01:59:53.269893"
     },
     "TSLL": {
       "symbol": "TSLL",
@@ -92,17 +92,17 @@
       "liquidity_score": 0.1675147057708641,
       "signal_decay_score": 0.0,
       "stop_loss_price": 9.94,
-      "time_stop_date": "2027-01-16",
+      "time_stop_date": "2027-01-17",
       "max_hold_days": 20,
       "kelly_fraction": 0,
       "risk_per_trade_pct": 0,
       "lookback_days": 82,
-      "timestamp": "2026-12-27T01:19:44.753751"
+      "timestamp": "2026-12-28T01:59:53.407014"
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
       "signal": 0,
-      "price": 49856.12890625,
+      "price": 49297.64453125,
       "expectancy": 0.004966892478234092,
       "avg_win": 0.031088043430856645,
       "avg_loss": -0.005788875561081076,
@@ -110,17 +110,17 @@
       "profit_factor": 2.211303201234112,
       "fee_adjusted_edge": 0.003366892478234092,
       "total_cost_bps": 16,
-      "regime": "mean_revert",
-      "regime_strength": 1.0,
-      "liquidity_score": 0.24289266348576116,
+      "regime": "neutral",
+      "regime_strength": 0.9683181204498683,
+      "liquidity_score": 0.24322486639606722,
       "signal_decay_score": 0.0,
-      "stop_loss_price": 49856.13,
-      "time_stop_date": "2027-01-16",
+      "stop_loss_price": 49297.64,
+      "time_stop_date": "2027-01-17",
       "max_hold_days": 20,
       "kelly_fraction": 0.1597685775652311,
       "risk_per_trade_pct": 15.97685775652311,
       "lookback_days": 119,
-      "timestamp": "2026-12-27T01:19:44.857594"
+      "timestamp": "2026-12-28T01:59:53.536245"
     }
   },
   "hormuz": {
@@ -151,18 +151,18 @@
     "liquidity_score": 0.24731145047495823,
     "signal_decay_score": 0.0,
     "stop_loss_price": 67.04,
-    "time_stop_date": "2027-01-16",
+    "time_stop_date": "2027-01-17",
     "max_hold_days": 20,
     "kelly_fraction": 0,
     "risk_per_trade_pct": 0,
     "lookback_days": 2258,
-    "timestamp": "2026-12-27T01:19:45.067303"
+    "timestamp": "2026-12-28T01:59:53.762980"
   },
   "sgov": {
     "price": 100.37,
     "yield_est": "~5.2%"
   },
-  "timestamp": "2026-12-27",
+  "timestamp": "2026-12-28",
   "config": {
     "fee_bps": 5,
     "slippage_bps": 3,
