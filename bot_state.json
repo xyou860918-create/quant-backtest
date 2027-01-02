@@ -22,10 +22,10 @@
       "symbol": "TSLL"
     },
     "BTC-USD": {
-      "signal": 1,
-      "upper": 49856.12890625,
+      "signal": 0,
+      "upper": 49938.203125,
       "lower": 43988.5390625,
-      "price": 49938.203125,
+      "price": 49323.1875,
       "symbol": "BTC-USD"
     }
   },
@@ -46,35 +46,35 @@
       "liquidity_score": 0.5388593628401992,
       "signal_decay_score": 0.0,
       "stop_loss_price": 30.12,
-      "time_stop_date": "2027-01-21",
+      "time_stop_date": "2027-01-22",
       "max_hold_days": 20,
       "kelly_fraction": 0,
       "risk_per_trade_pct": 0,
-      "lookback_days": 83,
-      "timestamp": "2027-01-01T02:34:49.594803"
+      "lookback_days": 82,
+      "timestamp": "2027-01-02T02:33:02.862165"
     },
     "QLD": {
       "symbol": "QLD",
       "signal": 0,
       "price": 73.58000183105469,
-      "expectancy": -0.017834655927576118,
-      "avg_win": 0.004449590817084227,
-      "avg_loss": -0.021018119748241883,
-      "win_rate": 0.125,
-      "profit_factor": 0.0302432300617758,
-      "fee_adjusted_edge": -0.01943465592757612,
+      "expectancy": -0.01875175458488166,
+      "avg_win": 0.0011842743896973054,
+      "avg_loss": -0.020080823183186925,
+      "win_rate": 0.0625,
+      "profit_factor": 0.003931692703012505,
+      "fee_adjusted_edge": -0.02035175458488166,
       "total_cost_bps": 16,
       "regime": "neutral",
       "regime_strength": 0.7572156013982655,
       "liquidity_score": 0.18661215525587424,
       "signal_decay_score": 0.0,
       "stop_loss_price": 73.58,
-      "time_stop_date": "2027-01-21",
+      "time_stop_date": "2027-01-22",
       "max_hold_days": 20,
       "kelly_fraction": 0,
       "risk_per_trade_pct": 0,
-      "lookback_days": 83,
-      "timestamp": "2027-01-01T02:34:49.783766"
+      "lookback_days": 82,
+      "timestamp": "2027-01-02T02:33:03.016805"
     },
     "TSLL": {
       "symbol": "TSLL",
@@ -92,35 +92,35 @@
       "liquidity_score": 0.1572751653508764,
       "signal_decay_score": 0.0,
       "stop_loss_price": 9.64,
-      "time_stop_date": "2027-01-21",
+      "time_stop_date": "2027-01-22",
       "max_hold_days": 20,
       "kelly_fraction": 0,
       "risk_per_trade_pct": 0,
-      "lookback_days": 83,
-      "timestamp": "2027-01-01T02:34:49.919452"
+      "lookback_days": 82,
+      "timestamp": "2027-01-02T02:33:03.151123"
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "signal": 1,
-      "price": 49938.203125,
+      "signal": 0,
+      "price": 49323.1875,
       "expectancy": 0.006507696765494278,
       "avg_win": 0.031088043430856645,
       "avg_loss": -0.004963131678341496,
-      "win_rate": 0.3181818181818182,
+      "win_rate": 0.30434782608695654,
       "profit_factor": 2.923104713174649,
       "fee_adjusted_edge": 0.004907696765494278,
       "total_cost_bps": 16,
       "regime": "neutral",
-      "regime_strength": 0.7391824109841967,
-      "liquidity_score": 0.20174197438010782,
-      "signal_decay_score": 1.0,
-      "stop_loss_price": 45620.09,
-      "time_stop_date": "2027-01-21",
+      "regime_strength": 0.7990703362165097,
+      "liquidity_score": 0.22889212865450398,
+      "signal_decay_score": 0.0,
+      "stop_loss_price": 49323.19,
+      "time_stop_date": "2027-01-22",
       "max_hold_days": 20,
-      "kelly_fraction": 0.2093311783987994,
-      "risk_per_trade_pct": 20.933117839879937,
+      "kelly_fraction": 0.19328862259819535,
+      "risk_per_trade_pct": 19.328862259819534,
       "lookback_days": 119,
-      "timestamp": "2027-01-01T02:34:50.053968"
+      "timestamp": "2027-01-02T02:33:03.280278"
     }
   },
   "hormuz": {
@@ -151,18 +151,18 @@
     "liquidity_score": 0.16702267583996827,
     "signal_decay_score": 1.0,
     "stop_loss_price": 58.14,
-    "time_stop_date": "2027-01-21",
+    "time_stop_date": "2027-01-22",
     "max_hold_days": 20,
     "kelly_fraction": 0,
     "risk_per_trade_pct": 0,
     "lookback_days": 2262,
-    "timestamp": "2027-01-01T02:34:50.285746"
+    "timestamp": "2027-01-02T02:33:03.476897"
   },
   "sgov": {
     "price": 100.46,
     "yield_est": "~5.2%"
   },
-  "timestamp": "2027-01-01",
+  "timestamp": "2027-01-02",
   "config": {
     "fee_bps": 5,
     "slippage_bps": 3,
